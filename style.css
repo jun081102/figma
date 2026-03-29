@@ -1,0 +1,30 @@
+.box {
+  position: relative;
+  width: 1440px;
+  height: 3268px;
+}
+
+.box .group {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 1442px;
+  height: 3268px;
+}
+
+.box .frame {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.box .step-into-style-shop {
+  position: absolute;
+  top: 464px;
+  left: 242px;
+  width: 686px;
+  height: 19px;
+}
